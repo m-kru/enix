@@ -7,7 +7,7 @@
 			"PositiveLookAhead": "\\s*="
 		},
 		"Keyword": {
-			"Regex": "\\b(const|import|type)\\b"
+			"Regex": "\\b(const|else|if|import|type)\\b"
 		},
 		"Number": {
 			"Regex": "(?i)\\b((0b[01_]+)|(0o[0-7_]+)|(0x[\\da-f_]+)|(\\d+(\\.\\d+)?(e[+-]?\\d+)?))\\b"
