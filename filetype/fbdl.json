@@ -37,7 +37,18 @@
 		"Name": "String",
 		"Style": "String",
 		"Start": {
+			"Regex": "\"",
+			"PositiveLookBehind": "=|\\+|\\s"
+		},
+		"End": {
 			"Regex": "\""
+		}
+	},
+	{
+		"Name": "Bit String",
+		"Style": "Value",
+		"Start": {
+			"Regex": "[bBoOxX]\""
 		},
 		"End": {
 			"Regex": "\""
